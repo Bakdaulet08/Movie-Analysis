@@ -44,7 +44,7 @@ This normalization enables proper **many-to-many relationships** in the Power BI
 
 An interactive Power BI dashboard for analyzing Hollywood movies, built with IMDb-style dark theme.
 
-## 📊 Pages
+## Pages
 
 ### Page 1 — Executive Overview
 High-level KPIs and trends across the entire dataset.
@@ -78,4 +78,4 @@ Directors, actors, and countries.
 - Movies by Country (bar chart)
 - Star Profile page with avg rating, genre breakdown, filmography
 
-## 🗃️ Data Model
+
