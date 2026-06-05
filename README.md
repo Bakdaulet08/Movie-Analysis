@@ -1,7 +1,7 @@
 # Movie Analysis
 
 
-## 🔧 Data Pipeline
+## Data Pipeline
 
 ### 1. Data Collection — Web Scraping
 Raw movie data was collected via **data parsing** using Python.
@@ -40,7 +40,7 @@ Original flat table was split into **5 relational tables**:
 | `Countries` | ~1,200 | One row per country per movie |
 
 This normalization enables proper **many-to-many relationships** in the Power BI data model and accurate aggregations by genre, actor, and country.
-# 🎬 Movie Analysis Dashboard — Power BI
+# Movie Analysis Dashboard — Power BI
 
 An interactive Power BI dashboard for analyzing Hollywood movies, built with IMDb-style dark theme.
 
