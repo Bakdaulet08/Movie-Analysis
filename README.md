@@ -81,4 +81,4 @@ Directors, actors, and countries.
 
 # Author
 ## Bakdaulet Zheksen
-Built as a data analytics portfolio project using real fighter data from a fighting league website. For educational purposes only!
+Built as a data analytics portfolio project using real Hollywood movie data. For educational purposes only!
