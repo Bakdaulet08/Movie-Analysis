@@ -1,5 +1,6 @@
 # Movie Analysis
 
+## Link To [Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZmZjNzdkMjAtOWNmYy00ZjE1LTgwMDYtM2E4NDdjMDI4MzcyIiwidCI6IjM0N2ZkODlmLTY5NmEtNDljYS05ZjhiLTk3MjRmNTc1MDQ3MSIsImMiOjl9&pageName=fc356c8d38038c9d0416)
 
 ## Data Pipeline
 
@@ -78,4 +79,6 @@ Directors, actors, and countries.
 - Movies by Country (bar chart)
 - Star Profile page with avg rating, genre breakdown, filmography
 
-
+# Author
+## Bakdaulet Zheksen
+Built as a data analytics portfolio project using real fighter data from a fighting league website. For educational purposes only!
